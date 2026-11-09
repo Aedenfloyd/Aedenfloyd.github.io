@@ -1,0 +1,13 @@
+#die {
+  height: 100px;
+  width: 100px;
+  background-color: lightgray; /* Feel free to customize */
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/McD-McChicken.jpg/330px-McD-McChicken.jpg");
+  background-position: center;
+  background-size: cover;
+  position: relative;
+}
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSR3iYNFsNOAePlF_zdNghALIPze-l40Rcim4959_heHonfHjjBOtPZWkM:https://ntvb.tmsimg.com/assets/assets/1686525_v9_aa.jpg&s=10.gif");
+   
+}
