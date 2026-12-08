@@ -12,7 +12,10 @@ body > div {
   position: relative;
   top: 350px;
 }
-
+#button-box2 {
+  position: relative;
+  top: 350px;
+}
 button {
   width: 120px;
   padding: 5px;
@@ -22,7 +25,15 @@ button {
 #apply {
   background: green;
 }
-
+#reddify {
+  background-color: red;
+}
 #reset {
-  background: red;
+  background: rgb(255, 0, 255);
+}
+#decBlue{
+   background:rgb(10, 241, 118)
+}
+body {
+  background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOeAhBT6A-2RG3XPOiv0Yjw0_zdO01O0lirS14Sdvcf6Rjzivks_xXOjmB:https://cdnb.artstation.com/p/assets/images/images/003/747/675/large/frankie-perez-magneto.jpg%3F1477060923&s=10.gif");
 }

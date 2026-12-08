@@ -1,17 +1,21 @@
 
 body {
-  background-color: darkgreen;
+   background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfDiFmnGTEaYzldrg1zuvzOBsdrE0IoMiYiWaTiqMMXow5EwfB3zljutB8:https://m.media-amazon.com/images/I/51cu7A%2Bl3zL._AC_UF894,1000_QL80_.jpg&s);
+  background-size: 220px 220px;
+
 }
 
 #board {
   width: 440px;
   height: 440px;
+   background: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRWE93C0nunSZfUBTAgMAH4XVhEsp2_p_0xwZku5Ut2E0Mm54Y4X8JdZse:https://substackcdn.com/image/fetch/%24s_!3v3e!,f_auto,q_auto:good,fl_progressive:steep/https%253A%252F%252Fsubstack-post-media.s3.amazonaws.com%252Fpublic%252Fimages%252F5cbac095-518b-4f00-a3c5-b9106365dc69_1080x1350.webp&s=10);
   border: 1px solid white;
   background-color: black;
   position: relative;
+  
 }
 
-#gameItem {
+#walker {
   background-color: teal;
   width: 50px;
   height: 50px;
